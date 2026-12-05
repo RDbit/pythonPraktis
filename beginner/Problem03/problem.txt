@@ -1,0 +1,20 @@
+Problem 3: Number Guessing Game
+Beginner
+Loops & Random Numbers
+
+Objective: Make a game where the computer picks a secret number from 1 to 20 and the player tries to guess it.
+
+Requirements:
+- Use the random module to choose a number from 1 to 20.
+- Keep asking until the player guesses correctly.
+- After each wrong guess, say whether the secret number is higher or lower.
+- Count and display how many guesses it took.
+- Bonus: Reject guesses that are outside 1 to 20.
+
+Example:
+Guess a number (1-20): 10
+Too low!
+Guess a number (1-20): 16
+Too high!
+Guess a number (1-20): 13
+You got it in 3 guesses!

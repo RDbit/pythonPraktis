@@ -1,0 +1,13 @@
+Problem 5: Reusable Grade Calculator
+Intermediate Beginner
+Functions & Validation
+
+Objective: Improve your grade calculator by organizing it into functions and checking that the scores are valid.
+
+Requirements:
+- Write a function that accepts a list of scores and returns the average.
+- Ask for three scores and make sure each is between 0 and 100.
+- If a score is outside that range, ask for it again.
+- Use the function to calculate the average.
+- Print the average and PASSED (75 or higher) or FAILED.
+- Bonus: Add a function that returns the letter grade: A (90+), B (80+), C (75+), or F.

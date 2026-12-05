@@ -1,0 +1,18 @@
+Problem 6: Mini Quiz
+Intermediate Beginner
+Dictionaries, Loops & Score Keeping
+
+Objective: Make a short quiz that asks questions, checks answers, and keeps score.
+
+Requirements:
+- Store at least five questions and answers in a dictionary.
+- Ask each question and compare the answer without worrying about uppercase/lowercase.
+- Tell the player whether each answer is correct.
+- Display the final score, such as 3 out of 5.
+- Bonus: Display a message based on the score (for example, “Great job!” for 4 or more).
+
+Example:
+What is 2 + 2? 4
+Correct!
+...
+Final score: 4 out of 5
