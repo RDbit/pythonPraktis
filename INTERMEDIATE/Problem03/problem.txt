@@ -1,0 +1,26 @@
+Problem 3: Expense Tracker
+Intermediate
+Lists, Functions & Data Summaries
+
+
+Objective: Record expenses and show a summary of how much was spent.
+
+Example output:
+Expense name: Lunch
+Amount: 12.50
+Add another expense? yes
+Expense name: Bus
+Amount: 3.00
+
+Total spent: 15.50
+Number of expenses: 2
+Average expense: 7.75
+
+
+Requirements:
+- Keep asking for an expense name and amount until the user is done.
+- Store each expense in a list.
+- Use functions to add expenses and calculate the summary.
+- Display the total, number of expenses, and average amount.
+- Reject amounts that are zero or less.
+- Bonus: Show the most expensive expense and its name.

@@ -1,0 +1,23 @@
+Problem 7: Countdown Timer
+Beginner
+Loops & Input
+
+
+Objective: Ask the user for a positive number and count down to zero.
+
+Example output:
+Enter a starting number: 5
+5
+4
+3
+2
+1
+Blast off!
+
+
+Requirements:
+- Ask the user for a starting number.
+- Use a loop to count down from that number to 1.
+- Print "Blast off!" after the countdown.
+- If the user enters 0 or a negative number, ask again.
+- Bonus: Let the user start another countdown without restarting the program.

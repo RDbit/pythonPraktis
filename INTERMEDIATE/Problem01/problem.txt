@@ -1,0 +1,22 @@
+Problem 1: Text Statistics
+Intermediate
+Strings, Dictionaries & Functions
+
+
+Objective: Create a program that asks the user for a sentence and reports useful statistics about its words and letters.
+
+Example output:
+Enter a sentence: Python is fun and Python is useful
+
+Word count: 7
+Character count (without spaces): 27
+Most common word: python (2 times)
+
+
+Requirements:
+- Ask the user to enter a sentence.
+- Create and use a function that counts the words.
+- Create and use a function that counts letters without spaces or punctuation.
+- Count how often each word appears, ignoring uppercase/lowercase.
+- Display the most common word and its count.
+- Bonus: If multiple words tie, display all of them.

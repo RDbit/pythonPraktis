@@ -1,0 +1,21 @@
+Problem 8: Multiplication Quiz
+Beginner
+Random Numbers, Loops & Score Keeping
+
+
+Objective: Make a short multiplication quiz with randomly chosen numbers.
+
+Example output:
+What is 4 x 6? 24
+Correct!
+What is 3 x 8? 20
+Not quite. The answer was 24.
+Final score: 1 out of 2
+
+
+Requirements:
+- Ask the user how many questions they want to answer.
+- Use the random module to choose two numbers for each question.
+- Keep track of the number of correct answers.
+- Show the correct answer when the user is wrong.
+- Display the final score.

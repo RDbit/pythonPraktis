@@ -1,0 +1,22 @@
+Problem 2: Contact Book
+Intermediate
+Dictionaries, Functions & Menus
+
+
+Objective: Build a small contact book that stores people's names and phone numbers.
+
+Example menu:
+1. Add or update a contact
+2. Search for a contact
+3. Show all contacts
+4. Quit
+
+
+Requirements:
+- Store contacts in a dictionary, using each person's name as the key.
+- Keep showing the menu until the user chooses to quit.
+- Let the user add a new contact or update an existing one.
+- Let the user search for a name and show the phone number if found.
+- Display a helpful message when a name is not in the contact book.
+- Organize the main actions into functions.
+- Bonus: Make searches ignore uppercase and lowercase differences.

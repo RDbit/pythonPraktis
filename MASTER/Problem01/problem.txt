@@ -1,0 +1,23 @@
+Problem 1: Personal Library Manager
+Master
+Functions, Dictionaries, Loops & Data Management
+
+
+Objective: Build a menu-based program for keeping track of books in a personal library.
+
+Example menu:
+1. Add a book
+2. Remove a book
+3. Search for a book
+4. Show all books
+5. Quit
+
+
+Requirements:
+- Store each book's title, author, and reading status.
+- Keep showing the menu until the user chooses to quit.
+- Add, remove, and search for books by title.
+- Show all books, including their author and whether they have been read.
+- Organize each menu action into its own function.
+- Handle a search or removal when the title is not in the library.
+- Bonus: Save the library to a file and load it when the program starts.

@@ -1,0 +1,24 @@
+Problem 3: JSON Inventory Manager
+Master
+Functions, Dictionaries, Files & Error Handling
+
+
+Objective: Create a menu-based inventory program that saves its data in a JSON file.
+
+Example menu:
+1. Add or update an item
+2. Remove an item
+3. Show inventory
+4. Show low-stock items
+5. Quit
+
+
+Requirements:
+- Store each item's name, quantity, and price.
+- Organize each menu action into a function.
+- Save changes to a JSON file so the inventory is still available next time.
+- Load the saved inventory when the program starts.
+- Handle the case where the save file does not exist yet.
+- Handle invalid menu choices and invalid quantities without crashing.
+- Show items whose quantity is below a limit chosen by the user.
+- Bonus: Display the total value of all inventory (quantity multiplied by price).
