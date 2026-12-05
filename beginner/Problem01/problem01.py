@@ -1,5 +1,9 @@
 print("this python program detect if the input kay odd or even")
 
-tungtungsahur = int(input("input na dong? "))
+tung = int(input("type here? "))
 
-print(f"ni\'qqa you are small as fuck {tungtungsahur}")
+if tung % 2 == 0:
+    print("its a even num")
+else: print("its odd")    
+
+
