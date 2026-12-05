@@ -1,0 +1,23 @@
+Problem 2: Simple Grade Calculator
+Beginner
+ Input & Conditional Statements
+
+
+Objective: Create a Python program that asks the user for three examination scores and calculates their average.
+
+The program should determine whether the student passed or failed.
+
+Example output:
+Enter Math score: 85
+Enter Science score: 90
+Enter English score: 80
+
+Average: 85.0
+Status: PASSED
+
+
+Requirements:
+- Ask for three scores.
+- Calculate their average.
+- If the average is 75 or higher, display PASSED.
+- Otherwise, display FAILED.

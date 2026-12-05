@@ -1,0 +1,24 @@
+Problem 1: Even or Odd Checker
+Beginner
+ Input & If-Else
+
+
+Objective: Create a Python program that asks the user to enter an integer and determines whether the number is EVEN or ODD.
+
+Example output:
+Enter a number: 15
+
+15 is an ODD number.
+
+
+Another example:
+Enter a number: 24
+
+24 is an EVEN number.
+
+
+Requirements:
+- Use input().
+- Convert the input into an integer.
+- Use an if-else statement.
+- Use the modulo operator %.
