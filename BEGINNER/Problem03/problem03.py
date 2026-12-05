@@ -1,15 +1,20 @@
 import random
 
-print("This is a python number guessing game try to guess what the computer picked number 1-20")
-input = int(input("try guess the number: "))
+thenum = random.randint(1, 20)
+guess = 0
+num_count= 0
 
-random = random.randint(1, 20)
+while thenum != guess:
+    guess = int(input("try guess the number: "))
+    num_count += 1
 
-if input == random:
-    print(f"you get the right num the number was {' 'join(random)} ")
-elif input > random:
-    print("ahh to much")
-elif input < random:
-    print("ahhh to low")
-else:print("that are way above 20 though")             
+    if guess < thenum:
+        print("ahhh to low")
+    
+    elif guess > thenum:
+        print("ahh to much")
+    
+
+print(f"ahhh you got it\n the num was {thenum}\n you guess it in a loop of {num_count}")
+       
 
