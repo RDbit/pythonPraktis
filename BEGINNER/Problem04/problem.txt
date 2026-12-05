@@ -2,11 +2,13 @@ Problem 4: Shopping List Total
 Beginner+ 
 Lists & Loops
 
-Objective: Ask the user for the prices of items, then show the total and average price.
+Objective: Ask the user for the prices of items,
+ then show the total and average price.
 
 Requirements:
 - Ask how many items the user wants to enter.
-- Use a loop to collect each item's price and store the prices in a list.
+- Use a loop to collect each item's price and store 
+   the prices in a list.
 - Display the list, total, and average price.
 - If the total is over 100, display a budget warning.
 - Bonus: Also display the most expensive item.
