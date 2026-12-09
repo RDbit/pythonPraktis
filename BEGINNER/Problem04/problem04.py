@@ -1,16 +1,20 @@
-
 item = int(input("how many item it is? "))
 budget = int(input("the budget? "))
-priceproduct1 = []
+producto = []
 
 for i in range(item):
     price1 = int(input(f"price of product {i + 1}? "))
-    priceproduct1.append(price1)
+    producto.append(price1)
 
-sums = int(sum(priceproduct1))
-lens = int(len(priceproduct1))
-maxs = int(max(priceproduct1))
-mins = int(min(priceproduct1))
+print(producto)
+average = sum(producto) / len(producto)
+tanan = sum(producto)
+mahal = max(producto)
+barato = min(producto)
 
-#status = 
-print(f"the average is {averages}\n the sum is {sums}\n the most expensive is {maxs}\n the cheapest is {mins} ")
+print(f"the average is {average:.2f}\n the sum is {tanan}\n the most expensive is {mahal}\n the cheapest is {barato} ")
+
+if tanan > budget:
+    print(f"sobra naka sa budget ba {tanan - budget}\n na ang budget ra nimo kay {budget} ra")
+elif tanan < budget:
+    print(f"naa kay sinsilyo ba {budget - tanan} nice job")

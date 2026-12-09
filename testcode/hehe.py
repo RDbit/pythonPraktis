@@ -1,10 +1,9 @@
- if sum(priceproduct) > budget:
-        print(f"the budget is to high your budget is only {budget}")
-        continue
-    if sum(priceproduct) < budget:
-        print(f"the budget is right in exact {budget}")
-        continue
-        
-    if sum(priceproduct) == budget:
-        print(f"the budget is right in exact {budget}")
-        continue
+ibutang = int(input("pila ka prutas? "))
+
+prutas = []
+
+for i in range(ibutang):
+    prutason = str(input(f"ibutang ang prutas mga {ibutang} lang "))
+    prutas.append(prutason)
+
+print(prutas)
