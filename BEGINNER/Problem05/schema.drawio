@@ -1,0 +1,25 @@
+<mxfile host="65bd71144e">
+    <diagram id="TuwVThqvrF8kRIKKUTvt" name="Page-1">
+        <mxGraphModel dx="518" dy="231" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="E2x5hyubaQVp0OcY6rSM-2" edge="1" parent="1" source="D7Fi1VMXgp9zTS8ZDyib-1" style="edgeStyle=none;html=1;" target="E2x5hyubaQVp0OcY6rSM-1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="D7Fi1VMXgp9zTS8ZDyib-1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Name" vertex="1">
+                    <mxGeometry height="50" width="105" x="350" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="E2x5hyubaQVp0OcY6rSM-4" edge="1" parent="1" source="E2x5hyubaQVp0OcY6rSM-1" style="edgeStyle=none;html=1;" target="E2x5hyubaQVp0OcY6rSM-3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="E2x5hyubaQVp0OcY6rSM-1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="LrN" vertex="1">
+                    <mxGeometry height="50" width="105" x="340" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="E2x5hyubaQVp0OcY6rSM-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="How many subject" vertex="1">
+                    <mxGeometry height="50" width="105" x="340" y="160" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
